@@ -1,4 +1,4 @@
-# Good job, John.
+# goodjobjohn.com
 
 John Basham’s portfolio and product journal, built with **Astro**. It generates a
 static site with shared components and the supplied photographic portfolio design.
