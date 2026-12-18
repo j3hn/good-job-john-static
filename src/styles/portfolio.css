@@ -360,7 +360,7 @@ h3 {
   color: var(--fg);
   border-color: transparent;
   padding-inline: 14px;
-  margin-inline: -14px;
+  /* margin-inline: -14px; */
 }
 .btn-ghost:hover {
   background: var(--surface);
@@ -390,7 +390,7 @@ h3 {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  filter: saturate(0.34) contrast(1.02);
+  /* filter: saturate(0.34) contrast(1.02); */
 }
 .portfolio-hero::before {
   content: "";
@@ -398,12 +398,11 @@ h3 {
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  background: linear-gradient(
-    90deg,
-    color-mix(in srgb, var(--accent) 84%, transparent) 0%,
-    color-mix(in srgb, var(--accent) 58%, transparent) 44%,
-    color-mix(in srgb, var(--accent) 22%, transparent) 100%
-  );
+  background: linear-gradient( 91deg, 
+color-mix(in srgb, var(--accent) 84%, #00000000) 0%, 
+color-mix(in srgb, var(--accent) 58%, #00000000) 44%, 
+color-mix(in srgb, #1a1c1e00 22%, transparent) 100% );
+opacity: .5;
 }
 .hero-copy {
   position: relative;
