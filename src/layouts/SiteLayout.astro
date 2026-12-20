@@ -15,7 +15,7 @@ interface Props {
 }
 const {
   title,
-  description = "John Basham — Product Designer and Agentic Developer. Products, experiments and notes from an independent practice.",
+  description = "John Basham, Product Designer and Agentic Developer. Products, experiments and notes from an independent practice.",
   home = false,
   wide = false,
 } = Astro.props;
@@ -30,10 +30,10 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title} — John Basham</title>
+    <title>{title} · John Basham</title>
     <meta name="description" content={description} />
     <meta name="theme-color" content="#fff" />
-    <meta property="og:title" content={`${title} — John Basham`} />
+    <meta property="og:title" content={`${title} · John Basham`} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <link rel="canonical" href={canonical} />

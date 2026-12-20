@@ -35,7 +35,7 @@ The page leads with a position rather than a product: _Reduce the noise. Amplify
 
 The whole site runs on a white field, a near-black ink and a single warm grey. There is no colour palette, no card grid and almost no iconography. Hierarchy comes from type scale, letter spacing and line breaks, so the sentence breaks fall where they should read rather than where the column happens to end.
 
-The only ornament is the contour drawing behind the hero — fine dotted lines that drift across the page edges. It carries the name without illustrating it: forest, flow, and the slow work of tending both.
+The only ornament is the contour drawing behind the hero: fine dotted lines that drift across the page edges. It carries the name without illustrating it: forest, flow, and the slow work of tending both.
 
 ## Showing the tools without screenshots
 

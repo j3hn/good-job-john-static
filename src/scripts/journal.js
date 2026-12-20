@@ -26,22 +26,22 @@ filters.forEach((button) =>
 );
 const chapters = {
   early: [
-    "2010 — 2015",
+    "2010 to 2015",
     "In10tion / Building a creative agency",
     "Co-founded a creative agency and led design, development and client delivery. Built custom websites, e-commerce stores and an education portal, while managing designers and developers.",
   ],
   making: [
-    "2017 — 2021",
+    "2017 to 2021",
     "Independent work / Making in the physical world",
     "CNC production at Sketch & Etch and industrial glass printing at Solos sat alongside independent web consulting. A chapter connecting digital design, materials, machinery and practical problem solving.",
   ],
   coast: [
-    "2021 — 2026",
+    "2021 to 2026",
     "We Are Coast / Design, development & delivery",
     "Led front-end design and development: UI/UX, custom WordPress and Shopify builds, deployment and infrastructure. Contributed to scoping, client training and mentoring.",
   ],
   now: [
-    "2026 — Present",
+    "2026 to Present",
     "Flowforest / Independent product practice",
     "Bringing product thinking, interface design and agentic development together through Runway, Flare and Slate. An ongoing interest in physical making continues through 3D printing.",
   ],

@@ -1,4 +1,4 @@
-# John Basham — design system
+# John Basham: design system
 
 The visual reference is the supplied `Design-gogo/john-basham-portfolio.html`.
 The live specimen is `/style-guide/`.

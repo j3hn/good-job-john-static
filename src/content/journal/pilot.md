@@ -2,7 +2,7 @@
 title: Pilot
 description: Pilot is a self-hosted planning workspace where the documentation is the source of work, and durable Pi agents implement against it. Open source, single owner, built with Svelte and Node.
 subtitle: Documentation is the source of work.
-summary: A self-hosted planning workspace where a durable agent implements the page you wrote — reachable from a phone, with the repository still owning the truth.
+summary: A self-hosted planning workspace where a durable agent implements the page you wrote, reachable from a phone, with the repository still owning the truth.
 eyebrow: 2026 · Self-hosted / Open source
 tags: Svelte 5 · Node · Pi Durable · SQLite
 pageTags: Svelte 5 · Node · Pi Durable · SQLite
@@ -18,7 +18,7 @@ cover:
   priority: true
 ---
 
-<p class="lead">Pilot is a workspace for the work rather than the code. Write the intent first — behaviour, decisions, open questions, diagrams — then let a durable agent implement against that page. The plan, the conversation and the result stay in one place, reachable from a phone, with the repository still owning the truth.</p>
+<p class="lead">Pilot is a workspace for the work rather than the code. Write the intent first (behaviour, decisions, open questions, diagrams), then let a durable agent implement against that page. The plan, the conversation and the result stay in one place, reachable from a phone, with the repository still owning the truth.</p>
 
 <a class="text-link" href="https://github.com/goodjobdev/pilot" target="_blank" rel="noopener noreferrer">View the repository on GitHub ↗</a>
 
@@ -45,9 +45,9 @@ Work items live in `docs/dashboard/board.md` inside the project, so the dependen
 
 ## What it is not
 
-Pilot is single owner by design: one person, one credential, no roles, no sharing and no rate limiting. The agent harness is code execution — agent tools are bounded to a project workspace, and a project you register is a directory the agent may write to, so it belongs in a container rather than on a workstation. The backup script covers documentation and deliberately excludes sessions, alert keys and credentials.
+Pilot is single owner by design: one person, one credential, no roles, no sharing and no rate limiting. The agent harness is code execution: agent tools are bounded to a project workspace, and a project you register is a directory the agent may write to, so it belongs in a container rather than on a workstation. The backup script covers documentation and deliberately excludes sessions, alert keys and credentials.
 
-An unclean kill leaves a lock, and the application refuses to start until an operator clears it — fail-closed, but a crash-loop until someone intervenes. The default provider is a scripted local stand-in, and the agent tools are question and note operations rather than a complete coding toolchain.
+An unclean kill leaves a lock, and the application refuses to start until an operator clears it: fail-closed, but a crash-loop until someone intervenes. The default provider is a scripted local stand-in, and the agent tools are question and note operations rather than a complete coding toolchain.
 
 ## Running it
 

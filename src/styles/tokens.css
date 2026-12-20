@@ -6,7 +6,7 @@
   --border: #dbdbdb;
   --accent: #1a1c1e;
 
-  /* derived tone — no new literals, contrast-safe secondary text */
+  /* derived tone: no new literals, contrast-safe secondary text */
   --muted-2: color-mix(in oklch, var(--muted) 62%, var(--fg));
 
   --font-display:

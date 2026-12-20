@@ -2,7 +2,7 @@
 title: Block Editor
 description: An experiment taking Gutenberg out of WordPress and into a standalone desktop app, with pages saved as local JSON files.
 subtitle: What if the block editor had a place of its own?
-summary: A standalone desktop experiment with Gutenberg’s editing canvas, a simple page list and local JSON files — source code included.
+summary: A standalone desktop experiment with Gutenberg’s editing canvas, a simple page list and local JSON files, source code included.
 eyebrow: 2026 · Experiment / Desktop tools
 tags: Gutenberg · Electron · React
 pageTags: Gutenberg · Electron · React · TypeScript

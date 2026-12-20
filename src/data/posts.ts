@@ -241,7 +241,7 @@ export const posts: Post[] = [
     id: "suzuki",
     title: "Suzuki Dealerships",
     href: "/suzuki/",
-    order: 65,
+    order: 5,
     category: "web",
     starred: true,
     tags: "Web design · Development · Multi-site",

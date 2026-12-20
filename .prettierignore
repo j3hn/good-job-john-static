@@ -1,4 +1,4 @@
-# Vendor / third-party assets — not ours to format
+# Vendor / third-party assets: not ours to format
 **/*.min.js
 **/*.min.css
 public/

@@ -1,4 +1,4 @@
-/* ─── tokens — bound to the registered John Basham design system ─── */
+/* ─── tokens: bound to the registered John Basham design system ─── */
 
 *,
 *::before,
@@ -56,7 +56,7 @@ h4 {
   color: var(--bg);
 }
 
-/* ─── frame — one bounded column, hairline edges throughout ─────── */
+/* ─── frame: one bounded column, hairline edges throughout ─────── */
 .container {
   min-width: 0;
 }
@@ -375,7 +375,7 @@ h3 {
 
 /* ─── sections ──────────────────────────────────────────────────── */
 
-/* ─── hero — full-bleed, screen-height, image backdrop ──────────── */
+/* ─── hero: full-bleed, screen-height, image backdrop ──────────── */
 .portfolio-hero {
   position: relative;
   max-width: none;
@@ -423,6 +423,18 @@ opacity: .5;
 .hero-copy .lead {
   margin-top: 24px;
   color: color-mix(in srgb, var(--bg) 82%, transparent);
+}
+.hero-copy .lead a {
+  color: var(--bg);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, var(--bg) 45%, transparent);
+  transition: text-decoration-color 0.2s ease;
+}
+.hero-copy .lead a:hover,
+.hero-copy .lead a:focus-visible {
+  text-decoration-color: var(--bg);
 }
 .portfolio-hero .eyebrow {
   color: color-mix(in srgb, var(--bg) 74%, transparent);
@@ -568,7 +580,7 @@ opacity: .5;
   fill: currentColor;
 }
 
-/* work section head — description flies out left, new copy enters from right */
+/* work section head: description flies out left, new copy enters from right */
 .work-head {
   overflow: hidden;
 }
@@ -588,7 +600,7 @@ opacity: .5;
   opacity: 0;
 }
 
-/* work rows — staggered transition between filters (exit, then enter) */
+/* work rows: staggered transition between filters (exit, then enter) */
 [data-post-id] {
   transition:
     opacity 0.42s var(--ease),
@@ -693,11 +705,6 @@ opacity: .5;
   align-items: center;
   gap: 12px;
 }
-.work-index {
-  font-size: var(--fs-meta);
-  color: var(--muted-2);
-  letter-spacing: 0.04em;
-}
 .work-info .h3 {
   display: inline-flex;
   align-items: baseline;
@@ -726,7 +733,7 @@ opacity: .5;
   display: none;
 }
 
-/* consistent image effect — monochrome until engaged */
+/* consistent image effect: monochrome until engaged */
 .work-media,
 .product-visual,
 .hero-portrait {
@@ -738,7 +745,7 @@ opacity: .5;
   filter: grayscale(1) contrast(1.02);
   transition: filter 0.7s ease;
 }
-/* shader shade — a cloned, pixelated + grainy copy stacked over the image,
+/* shader shade: a cloned, pixelated + grainy copy stacked over the image,
        crossfaded away on reveal so the pixelation dissolves instead of snapping */
 .shade-layer {
   position: absolute;
@@ -1322,7 +1329,7 @@ button:hover {
   color: var(--muted-2);
 }
 
-/* journal articles — figures, captions and code laid out from Markdown */
+/* journal articles: figures, captions and code laid out from Markdown */
 .article-cover,
 .article-prose figure {
   margin: 0;

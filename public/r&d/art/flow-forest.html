@@ -249,7 +249,7 @@
     <!-- ── Sidebar ──────────────────────────────────── -->
     <div class="sidebar">
         <h1>Canopy Intelligence</h1>
-        <div class="subtitle">Paths that discover themselves — roots, canopy, and the intelligence of systems that never planned to be beautiful.</div>
+        <div class="subtitle">Paths that discover themselves: roots, canopy, and the intelligence of systems that never planned to be beautiful.</div>
 
         <!-- Seed Section -->
         <div class="control-section">
@@ -338,7 +338,7 @@
 
 <script>
 // ════════════════════════════════════════════════════════════════════════════
-// FLOW FOREST — CANOPY INTELLIGENCE
+// FLOW FOREST: CANOPY INTELLIGENCE
 // A generative art system expressing the emergent wisdom of organic paths
 // ════════════════════════════════════════════════════════════════════════════
 
@@ -428,7 +428,7 @@ function initializeSystem() {
         particles.push(new Particle(i));
     }
 
-    // Begin in darkness — the forest will grow into the light
+    // Begin in darkness: the forest will grow into the light
     background(BG_R, BG_G, BG_B);
 }
 
@@ -459,7 +459,7 @@ class Particle {
 
     // ── Spawn / Respawn ───────────────────────────────────────────────────
     spawn() {
-        // Root zone — biased toward lower canvas via power curve
+        // Root zone: biased toward lower canvas via power curve
         let depthBias = pow(random(), 0.55);
         this.x     = width  * (0.04 + random() * 0.92);
         this.y     = height * (0.52 + depthBias * 0.48);
@@ -477,17 +477,17 @@ class Particle {
         // Each type enacts a different relationship to the shared flow field.
         let roll = random();
         if (roll < 0.030) {
-            // LIGHT — rare, fine, rises fastest, carries luminance upward
+            // LIGHT: rare, fine, rises fastest, carries luminance upward
             this.type = 'light';
             this.sw        = random(0.10, 0.42);
             this.baseSpeed = random(0.75, 2.10);
             this.maxAge    = random(180, 500);
         } else if (roll < 0.165) {
-            // BRANCH — lateral dispersers, create horizontal canopy density
+            // BRANCH: lateral dispersers, create horizontal canopy density
             this.type = 'branch';
             this.sw   = random(0.18, 0.70);
         } else if (roll < 0.330) {
-            // ROOT — deep, slow, thick; the dark anchoring grammar
+            // ROOT: deep, slow, thick; the dark anchoring grammar
             this.type      = 'root';
             this.y         = height * (0.76 + random() * 0.24);
             this.prevY     = this.y;
@@ -495,11 +495,11 @@ class Particle {
             this.sw        = random(0.38, 1.35);
             this.maxAge    = random(140, 380);
         } else {
-            // TENDRIL — primary population; upward flow with organic drift
+            // TENDRIL: primary population; upward flow with organic drift
             this.type = 'tendril';
         }
 
-        // Each particle inhabits its own slice of noise space —
+        // Each particle inhabits its own slice of noise space:
         // they share the same field but experience it differently
         this.nz1 = random(0,   450);
         this.nz2 = random(450, 900);
@@ -507,12 +507,12 @@ class Particle {
 
     // ── Update ────────────────────────────────────────────────────────────
     update() {
-        // Time advances slowly — the forest breathes, never settles
+        // Time advances slowly: the forest breathes, never settles
         let t = globalTime * 0.00032;
 
         // ── Multi-octave flow field ──────────────────────────────────────
-        // Large scale (s1): slow forest-structure drift — the majestic rhythms
-        // Medium scale (s2): branch-level variation — the local negotiations
+        // Large scale (s1): slow forest-structure drift, the majestic rhythms
+        // Medium scale (s2): branch-level variation, the local negotiations
         let s1 = 0.0026;
         let s2 = 0.0072 * (0.38 + params.flowComplexity * 0.62);
 
@@ -535,7 +535,7 @@ class Particle {
         // ── Upward force ─────────────────────────────────────────────────
         let h = 1.0 - this.y / height;  // 0 = bottom, 1 = top
 
-        // Taper rise near crown — particles spread and slow as they reach light
+        // Taper rise near crown: particles spread and slow as they reach light
         let crownTaper = h > 0.72 ? map(h, 0.72, 1.0, 1.0, 0.22) : 1.0;
 
         // Subtle center-warmth: paths near the middle rise slightly faster
@@ -552,9 +552,9 @@ class Particle {
         let targetVX = (cos(angle) * lateralMod + crownPull) * this.baseSpeed;
         let targetVY =  sin(angle) * 0.32         * this.baseSpeed + upForce;
 
-        // ── Inertia — the "discovery" quality ───────────────────────────
+        // ── Inertia: the "discovery" quality ───────────────────────────
         // Velocity changes slowly toward the field: particles carry history.
-        // This single constant — tuned across many iterations — is what makes
+        // This single constant (tuned across many iterations) is what makes
         // paths feel like negotiation rather than obedience.
         let inertia = this.type === 'branch' ? 0.044 : 0.058;
         this.vx = lerp(this.vx, targetVX, inertia);
@@ -576,7 +576,7 @@ class Particle {
     render() {
         let h = 1.0 - this.y / height;
 
-        // Lifecycle fade: soft in, soft out — particles arrive and depart gently
+        // Lifecycle fade: soft in, soft out. Particles arrive and depart gently
         let fadeIn  = constrain(this.age / 30.0, 0, 1);
         let fadeOut = constrain((this.maxAge - this.age) / 30.0, 0, 1);
         let alpha   = params.trailDensity * fadeIn * fadeOut;
@@ -598,7 +598,7 @@ class Particle {
             return lerpColor(pal.gold0, pal.light1, t * t);
         }
 
-        // Noise-driven light breaks in upper canopy —
+        // Noise-driven light breaks in upper canopy:
         // the unpredictable moments when light actually gets through
         if (h > 0.55) {
             let ln = noise(

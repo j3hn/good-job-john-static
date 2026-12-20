@@ -50,12 +50,12 @@ if (feed) {
     selected: [
       "Selected work",
       "Projects built with people, for people.",
-      "Client and independent work across e-commerce, education, hospitality and culture — carried from first sketch through to production.",
+      "Client and independent work across e-commerce, education, hospitality and culture, carried from first sketch through to production.",
     ],
     all: [
       "All work",
       "A practice in progress.",
-      "Every project, product, experiment and field note — from client websites to independent software and small tools.",
+      "Every project, product, experiment and field note, from client websites to independent software and small tools.",
     ],
     web: [
       "Web",

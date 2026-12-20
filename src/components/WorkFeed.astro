@@ -34,7 +34,7 @@ const note = posts.find((post) => post.category === "write")!;
     </div>
     <p class="lead" id="workDesc">
       Client and independent work across e-commerce, education, hospitality and
-      culture — carried from first sketch through to production.
+      culture, carried from first sketch through to production.
     </p>
   </div>
   <div class="filter" role="group" aria-label="Filter posts by category">
@@ -69,7 +69,7 @@ const note = posts.find((post) => post.category === "write")!;
   ></span>
   <div id="workList">
     <div class="post-group" data-post-group>
-      {web.map((post, index) => (
+      {web.map((post) => (
         <article
           class="work-row"
           data-category={post.category}
@@ -99,9 +99,6 @@ const note = posts.find((post) => post.category === "write")!;
           </figure>
           <div class="work-info">
             <div class="work-top">
-              <span class="work-index num">
-                {String(index + 1).padStart(2, "0")}
-              </span>
               <span class="meta">{post.tags}</span>
             </div>
             <h3 class="h3">
@@ -144,7 +141,7 @@ const note = posts.find((post) => post.category === "write")!;
           <h2 class="h2">Software I’m designing and building.</h2>
         </div>
         <p class="lead">
-          Local-first tools made through Flowforest — where product thinking,
+          Local-first tools made through Flowforest, where product thinking,
           interface design and agentic development come together.
         </p>
       </div>
@@ -252,7 +249,7 @@ const note = posts.find((post) => post.category === "write")!;
           <h2 class="h2">A little room to experiment.</h2>
         </div>
         <p class="lead">
-          Small tools, visual studies and ideas followed out of curiosity — a
+          Small tools, visual studies and ideas followed out of curiosity: a
           look inside my R&amp;D folder.
         </p>
       </div>
@@ -303,6 +300,6 @@ const note = posts.find((post) => post.category === "write")!;
     </div>
   </div>
   <p class="work-empty" id="workEmpty" hidden>
-    No posts in this category yet — try another filter.
+    No posts in this category yet. Try another filter.
   </p>
 </section>

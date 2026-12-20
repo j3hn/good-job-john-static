@@ -69,9 +69,9 @@ homepage, `/work/` and the article back-links.
 
 Every entry has two editorial controls:
 
-- `order` — its position in the work feed. Lower numbers come first, so gaps such
+- `order`: its position in the work feed. Lower numbers come first, so gaps such
   as 10, 20, 30 leave room to insert an entry without renumbering the rest.
-- `starred` — recommended work. `true` puts the entry under the star filter;
+- `starred`: recommended work. `true` puts the entry under the star filter;
   `false` leaves it in All and its category only.
 
 In a journal file these live in the frontmatter. Add an article by creating

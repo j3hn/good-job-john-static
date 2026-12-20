@@ -27,10 +27,10 @@ The solar installation reports everything, but opening a monitoring dashboard fo
 
 ## The four steps
 
-1. **Schedule Trigger** — runs the workflow every hour.
-2. **HTTP Request** — calls `vrmapi.victronenergy.com/v2/installations/<id>/diagnostics` with an `X-Authorization: Token …` header.
-3. **Edit Fields** — picks the state of charge out of the response. VRM returns a long `records` array, so the field is read by index and renamed to `Charge`.
-4. **Telegram** — sends `State of Charge: …` with the charge value to a chat ID.
+1. **Schedule Trigger**: runs the workflow every hour.
+2. **HTTP Request**: calls `vrmapi.victronenergy.com/v2/installations/<id>/diagnostics` with an `X-Authorization: Token …` header.
+3. **Edit Fields**: picks the state of charge out of the response. VRM returns a long `records` array, so the field is read by index and renamed to `Charge`.
+4. **Telegram**: sends `State of Charge: …` with the charge value to a chat ID.
 
 ## The only awkward part
 
